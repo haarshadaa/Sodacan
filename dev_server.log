@@ -1,0 +1,34 @@
+
+> app@1.0.0 dev
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+
+✓ Starting...
+✓ Ready in 694ms
+○ Compiling / ...
+ GET / 200 in 6.8s (compile: 5.9s, render: 946ms)
+ GET / 200 in 117ms (compile: 6ms, render: 111ms)
+ GET / 200 in 468ms (compile: 164ms, render: 303ms)
+ GET / 200 in 108ms (compile: 5ms, render: 103ms)
+ GET / 200 in 110ms (compile: 6ms, render: 103ms)
+ GET / 200 in 191ms (compile: 6ms, render: 185ms)
+ GET / 200 in 95ms (compile: 4ms, render: 91ms)
+ GET / 200 in 103ms (compile: 4ms, render: 99ms)
+ GET / 200 in 95ms (compile: 5ms, render: 90ms)
+ GET / 200 in 89ms (compile: 4ms, render: 85ms)
+ GET / 200 in 92ms (compile: 5ms, render: 87ms)
+ GET / 200 in 85ms (compile: 3ms, render: 81ms)
+ GET / 200 in 83ms (compile: 4ms, render: 79ms)
+ GET / 200 in 90ms (compile: 4ms, render: 87ms)
+ GET / 200 in 90ms (compile: 3ms, render: 87ms)
+ GET / 200 in 180ms (compile: 10ms, render: 170ms)
+ GET / 200 in 96ms (compile: 6ms, render: 90ms)
+ GET / 200 in 96ms (compile: 3ms, render: 93ms)
+ GET / 200 in 111ms (compile: 4ms, render: 107ms)
+ GET / 200 in 95ms (compile: 4ms, render: 91ms)
+ GET / 200 in 130ms (compile: 5ms, render: 125ms)
+ GET / 200 in 113ms (compile: 4ms, render: 108ms)
+[?25h
